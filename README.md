@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hey, I'm Tomex 👋
 
-<!--
-**tomexsans/tomexsans** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Software Developer** who enjoys building things, solving problems, and learning new technologies.
 
-Here are some ideas to get you started:
+### 🧰 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Backend**
+
+* 🐘 PHP · Laravel
+* 🐹 Go
+* 🐘 PostgreSQL
+
+**Frontend**
+
+* ⚛️ React.js
+* 💚 Vue.js
+* 🎨 Tailwind CSS
+* ⚡ Inertia.js
+
+**Tools & Technologies**
+
+* 🔌 REST APIs
+* 🏗️ Repository Pattern
+* 📦 Docker · Podman
+* 🚀 CI/CD
+* 🐙 Git · GitHub
+
+### 🚀 What I Do
+
+I enjoy working across the **backend and frontend**, building clean APIs, designing practical architectures, and turning ideas into applications that people can actually use.
+
+🌱 Always learning. Always building.
